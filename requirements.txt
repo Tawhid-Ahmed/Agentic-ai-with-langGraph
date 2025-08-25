@@ -5,3 +5,7 @@ langchain-community
 ipykernel
 python-dotenv
 langchain-groq
+arxiv
+wikipedia
+python-dotenv
+langchain-groq
